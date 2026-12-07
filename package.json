@@ -35,7 +35,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "concurrently": "^10.0.3",
+    "concurrently": "^10.1.0",
     "wait-on": "^9.0.10"
   },
   "devDependencies": {
